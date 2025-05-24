@@ -1,0 +1,207 @@
+/* b3ffc0
+264653 */
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+ul {
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+}
+
+body {
+    background-color: #ccfad4;
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+h1 {
+    margin-top: 15px;
+    color: #023b0b;
+    font-size: 40px;
+}
+
+h2 {
+
+    color: #023b0b;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+p {
+    font-size: 19px;
+}
+
+button {
+    width: 150px;
+    background-color: #023b0b;
+    color: #ccfad4;
+    border: 2px solid #023b0b;
+    border-radius: 50px;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+button>a {
+    color: #ffff;
+    text-decoration: none;
+}
+
+
+
+span>abbr {
+    text-decoration: none;
+    background-color: #b7d3bb;
+}
+
+
+
+nav>div {
+    background-color: #023b0b;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    height: 50px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    text-align: center;
+    padding-top: 10px;
+    justify-content: center;
+}
+
+
+li a {
+    text-decoration: none;
+    color: white;
+
+    margin-right: 30px;
+}
+
+.logo {
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+    padding-top: 5px;
+    padding-left: 5px;
+}
+
+hr {
+    color: #023b0b;
+    margin-top: 20px;
+}
+
+
+
+.hero-section {
+
+    display: flex;
+}
+
+.hero-content {
+
+    width: 600px;
+}
+
+.hero-content h1,
+p {
+    padding: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.hero-img {
+
+    padding: 10px;
+    text-align: center;
+    width: 400px;
+}
+
+.hero-img img {
+    width: 350px;
+    border-radius: 30%;
+    margin-top: 20px;
+    border: 2px solid #023b0b;
+
+}
+
+.hero-btn {
+    margin-left: 10px;
+
+}
+
+
+
+
+/* Cards Section */
+
+
+
+   
+    
+
+
+.cards {
+  
+    width: 900px;
+    display: flex;
+    justify-content: space-between;
+   margin-bottom: 100px;
+   
+
+}
+
+.card-img img {
+    width: 270px;
+    margin-top:5px;
+
+}
+
+.card {
+    border: 1px solid black;
+    border-radius: 2%;
+    width: 280px;
+    margin: 10px;
+     justify-content: center;
+     align-items: center;
+}
+
+
+
+
+
+
+
+
+
+.card-h2{
+     font-size: 40px;
+     margin-bottom: 10px;
+   margin-top: 30px;
+    }
+
+.card-h5 {
+    font-size: 24px;
+}
+
+.card-p {
+    font-size: 14px;
+    padding-left: 0px;
+}
+    
+.cd-btn {
+    font-size: 14px;
+    width: 100px;
+    margin-bottom: 10px;
+}
